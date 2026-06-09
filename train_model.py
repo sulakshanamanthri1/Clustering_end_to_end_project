@@ -1,0 +1,13 @@
+from src.clustering import (
+    load_data,
+    preprocess_data,
+    train_and_save_model
+)
+
+df = load_data()
+
+X_scaled, _ = preprocess_data(df)
+
+train_and_save_model(X_scaled)
+
+print("Model saved successfully!")
